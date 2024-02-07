@@ -9,8 +9,7 @@ Welcome to the JobO wiki. This homepage provides links to additional information
 - [[Vision Statement]]    
 - [[Requirements]]
 - [[Installation Instruction]]
-- [[UI Mockup]]
-- [[UML Diagram]]
+- [UI Mockup](https://www.figma.com/file/fl68lXSVARjzpVAt5NB9Jn/JobO?type=design&node-id=12%3A6166&mode=design&t=z455rIQlQNKwYgUo-1)
 
 ### Iteration Plans
 
