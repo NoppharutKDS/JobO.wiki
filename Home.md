@@ -9,10 +9,15 @@ Welcome to the JobO wiki. This homepage provides links to additional information
 - [[Vision Statement]]    
 - [[Requirements]]
 - [[Installation Instruction]]
-- [UI Mockup](https://www.figma.com/file/fl68lXSVARjzpVAt5NB9Jn/JobO?type=design&node-id=12%3A6166&mode=design&t=z455rIQlQNKwYgUo-1)
+- [UI Design](https://www.figma.com/file/fl68lXSVARjzpVAt5NB9Jn/JobO?type=design&node-id=12%3A6166&mode=design&t=z455rIQlQNKwYgUo-1)
 
 ### Iteration Plans
 
 - [[Iteration 1]]
 - [[Iteration 2]]
 - [[Iteration 3]]
+
+### Other Documents
+
+- [Trello Sprint 1](https://trello.com/b/NkmAkKRP/jobo-sprint-1)
+- [Trello Sprint 2](https://trello.com/b/GjMZQP4b/jobo-sprint-2)
