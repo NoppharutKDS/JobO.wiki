@@ -5,7 +5,7 @@ Welcome to the JobO wiki. This homepage provides links to additional information
 ### Project Documents
 
 - [Project Proposal](https://docs.google.com/document/d/1_F7zcKDu_fhdRqYmtntcHSbQtSCVa58D/edit)
-- [SSDR](https://docs.google.com/document/d/1DFG_pfSnMOKZO0l4Q7NeMfNGvMw2erNBYqnMqIc2zMc/edit)
+- [SSDR](https://drive.google.com/file/d/1mtsrKR6UkyilzAk8uWv4cFvaQ_pIF6WS/view?usp=sharing)
 - [[Vision Statement]]    
 - [[Requirements]]
 - [[Installation Instruction]]
