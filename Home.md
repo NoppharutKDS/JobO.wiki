@@ -22,3 +22,4 @@ Welcome to the JobO wiki. This homepage provides links to additional information
 
 - [Trello Sprint 1](https://trello.com/b/NkmAkKRP/jobo-sprint-1)
 - [Trello Sprint 2](https://trello.com/b/GjMZQP4b/jobo-sprint-2)
+- [Trello Sprint 3](https://trello.com/b/M6MnPTPR/jobo-sprint-3)
