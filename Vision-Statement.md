@@ -1,0 +1,3 @@
+Our project is a mobile application that will display a list of internships hiring companies present in Thailand that runs on both iOS and Android platforms. We will create an application that can be easily used by users for sharing their experience and information related to the company.
+
+JobO is being produced for people who looking for an internship or cooperation job with a company based on specific desires, also companies that want to recruit interns to join their specific requirements or program.
